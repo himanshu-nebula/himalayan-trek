@@ -11,6 +11,8 @@
     "lint": "next lint",
     "test": "vitest",
     "test-e2e": "yarn playwright test",
+    "db:seed": "node scripts/db-seed.js",
+    "db:reset": "node scripts/db-reset.js",
     "prepare": "husky || exit 0",
     "check-types": "tsc --project tsconfig.json --pretty --noEmit",
     "generate": "plop",
