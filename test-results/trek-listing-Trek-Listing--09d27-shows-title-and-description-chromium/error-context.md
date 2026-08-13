@@ -1,0 +1,282 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e5]:
+        - link "Himalayan Treks" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img [ref=e8]
+          - generic [ref=e11]: Himalayan Treks
+        - navigation [ref=e13]:
+          - link "Home" [ref=e14] [cursor=pointer]:
+            - /url: /
+          - link "All Treks" [ref=e15] [cursor=pointer]:
+            - /url: /treks
+          - link "About" [ref=e16] [cursor=pointer]:
+            - /url: /about
+          - link "Contact" [ref=e17] [cursor=pointer]:
+            - /url: /contact
+        - generic [ref=e18]:
+          - link "Login" [ref=e19] [cursor=pointer]:
+            - /url: /auth/login
+            - button "Login" [ref=e20]:
+              - generic [ref=e21]: Login
+          - link "Sign Up" [ref=e22] [cursor=pointer]:
+            - /url: /auth/register
+            - button "Sign Up" [ref=e23]:
+              - generic [ref=e24]: Sign Up
+    - main [ref=e25]:
+      - generic [ref=e28]:
+        - paragraph [ref=e29]: Himalayan Expeditions
+        - heading "All Treks" [level=1] [ref=e30]
+        - paragraph [ref=e31]: Browse our curated collection of guided Himalayan treks across India. Filter by duration and difficulty to find your perfect adventure.
+      - generic [ref=e34]:
+        - complementary [ref=e35]:
+          - generic [ref=e37]:
+            - heading "Filters" [level=3] [ref=e39]
+            - generic [ref=e40]:
+              - heading "Duration" [level=4] [ref=e41]
+              - generic [ref=e42]:
+                - button "All Durations" [ref=e43] [cursor=pointer]
+                - button "1 Day" [ref=e44] [cursor=pointer]
+                - button "2 Days" [ref=e45] [cursor=pointer]
+                - button "3-4 Days" [ref=e46] [cursor=pointer]
+                - button "5+ Days (Expeditions)" [ref=e47] [cursor=pointer]
+            - generic [ref=e48]:
+              - heading "Difficulty Level" [level=4] [ref=e49]
+              - generic [ref=e50]:
+                - button "All Levels" [ref=e51] [cursor=pointer]
+                - button "Easy" [ref=e52] [cursor=pointer]
+                - button "Moderate" [ref=e53] [cursor=pointer]
+                - button "Difficult" [ref=e54] [cursor=pointer]
+        - generic [ref=e55]:
+          - paragraph [ref=e56]: 6 treks found
+          - generic [ref=e57]:
+            - link "Kedarkantha Summit Trek Easy 2 Days Govind Wildlife Sanctuary | Uttarakhand Kedarkantha Summit Trek A beginner-friendly winter summit trek through snow-laden pine forests to one of the most rewarding sunrise viewpoints in the Himalayas. 12,500 ft Uttarakhand From ₹4,999 View Trek" [ref=e58] [cursor=pointer]:
+              - /url: /treks/kedarkantha
+              - generic [ref=e59]:
+                - img "Kedarkantha Summit Trek" [ref=e60]
+                - generic [ref=e62]:
+                  - generic [ref=e63]: Easy
+                  - generic [ref=e64]:
+                    - img [ref=e65]
+                    - text: 2 Days
+                - generic [ref=e67]:
+                  - paragraph [ref=e68]: Govind Wildlife Sanctuary | Uttarakhand
+                  - heading "Kedarkantha Summit Trek" [level=3] [ref=e69]
+              - generic [ref=e70]:
+                - paragraph [ref=e71]: A beginner-friendly winter summit trek through snow-laden pine forests to one of the most rewarding sunrise viewpoints in the Himalayas.
+                - generic [ref=e72]:
+                  - generic [ref=e73]:
+                    - img [ref=e74]
+                    - text: 12,500 ft
+                  - generic [ref=e76]:
+                    - img [ref=e77]
+                    - text: Uttarakhand
+                - generic [ref=e80]:
+                  - generic [ref=e81]:
+                    - text: From
+                    - paragraph [ref=e82]: ₹4,999
+                  - generic [ref=e83]:
+                    - text: View Trek
+                    - img [ref=e84]
+            - link "Valley of Flowers Trek Moderate 6 Days Garhwal Himalayas | Uttarakhand Valley of Flowers Trek Walk through a UNESCO World Heritage meadow bursting with over 500 species of wildflowers, set against the backdrop of towering Himalayan peaks. 14,400 ft Uttarakhand From ₹10,500 View Trek" [ref=e86] [cursor=pointer]:
+              - /url: /treks/valley-of-flowers
+              - generic [ref=e87]:
+                - img "Valley of Flowers Trek" [ref=e88]
+                - generic [ref=e90]:
+                  - generic [ref=e91]: Moderate
+                  - generic [ref=e92]:
+                    - img [ref=e93]
+                    - text: 6 Days
+                - generic [ref=e95]:
+                  - paragraph [ref=e96]: Garhwal Himalayas | Uttarakhand
+                  - heading "Valley of Flowers Trek" [level=3] [ref=e97]
+              - generic [ref=e98]:
+                - paragraph [ref=e99]: Walk through a UNESCO World Heritage meadow bursting with over 500 species of wildflowers, set against the backdrop of towering Himalayan peaks.
+                - generic [ref=e100]:
+                  - generic [ref=e101]:
+                    - img [ref=e102]
+                    - text: 14,400 ft
+                  - generic [ref=e104]:
+                    - img [ref=e105]
+                    - text: Uttarakhand
+                - generic [ref=e108]:
+                  - generic [ref=e109]:
+                    - text: From
+                    - paragraph [ref=e110]: ₹10,500
+                  - generic [ref=e111]:
+                    - text: View Trek
+                    - img [ref=e112]
+            - link "Nag Tibba Weekend Trek Easy 1 Day Garhwal Himalayas | Uttarakhand Nag Tibba Weekend Trek A perfect one-day Himalayan getaway from Delhi — reach a 9,900 ft summit through oak and deodar forests in a single weekend. 9,915 ft Uttarakhand From ₹1,499 View Trek" [ref=e114] [cursor=pointer]:
+              - /url: /treks/nag-tibba
+              - generic [ref=e115]:
+                - img "Nag Tibba Weekend Trek" [ref=e116]
+                - generic [ref=e118]:
+                  - generic [ref=e119]: Easy
+                  - generic [ref=e120]:
+                    - img [ref=e121]
+                    - text: 1 Day
+                - generic [ref=e123]:
+                  - paragraph [ref=e124]: Garhwal Himalayas | Uttarakhand
+                  - heading "Nag Tibba Weekend Trek" [level=3] [ref=e125]
+              - generic [ref=e126]:
+                - paragraph [ref=e127]: A perfect one-day Himalayan getaway from Delhi — reach a 9,900 ft summit through oak and deodar forests in a single weekend.
+                - generic [ref=e128]:
+                  - generic [ref=e129]:
+                    - img [ref=e130]
+                    - text: 9,915 ft
+                  - generic [ref=e132]:
+                    - img [ref=e133]
+                    - text: Uttarakhand
+                - generic [ref=e136]:
+                  - generic [ref=e137]:
+                    - text: From
+                    - paragraph [ref=e138]: ₹1,499
+                  - generic [ref=e139]:
+                    - text: View Trek
+                    - img [ref=e140]
+            - link "Triund Hill Trek Easy 1 Day Dhauladhar Range | Himachal Pradesh Triund Hill Trek A stunning day trek above Dharamshala with uninterrupted views of the Dhauladhar range and the Kangra valley below. 9,350 ft Himachal Pradesh From ₹999 View Trek" [ref=e142] [cursor=pointer]:
+              - /url: /treks/triund
+              - generic [ref=e143]:
+                - img "Triund Hill Trek" [ref=e144]
+                - generic [ref=e146]:
+                  - generic [ref=e147]: Easy
+                  - generic [ref=e148]:
+                    - img [ref=e149]
+                    - text: 1 Day
+                - generic [ref=e151]:
+                  - paragraph [ref=e152]: Dhauladhar Range | Himachal Pradesh
+                  - heading "Triund Hill Trek" [level=3] [ref=e153]
+              - generic [ref=e154]:
+                - paragraph [ref=e155]: A stunning day trek above Dharamshala with uninterrupted views of the Dhauladhar range and the Kangra valley below.
+                - generic [ref=e156]:
+                  - generic [ref=e157]:
+                    - img [ref=e158]
+                    - text: 9,350 ft
+                  - generic [ref=e160]:
+                    - img [ref=e161]
+                    - text: Himachal Pradesh
+                - generic [ref=e164]:
+                  - generic [ref=e165]:
+                    - text: From
+                    - paragraph [ref=e166]: ₹999
+                  - generic [ref=e167]:
+                    - text: View Trek
+                    - img [ref=e168]
+            - link "Hampta Pass Trek Moderate 4 Days Pir Panjal Range | Himachal Pradesh Hampta Pass Trek A dramatic crossover trek from the lush green Kullu valley to the barren moonscape of Lahaul — two contrasting worlds in four days. 14,100 ft Himachal Pradesh From ₹7,999 View Trek" [ref=e170] [cursor=pointer]:
+              - /url: /treks/hampta-pass
+              - generic [ref=e171]:
+                - img "Hampta Pass Trek" [ref=e172]
+                - generic [ref=e174]:
+                  - generic [ref=e175]: Moderate
+                  - generic [ref=e176]:
+                    - img [ref=e177]
+                    - text: 4 Days
+                - generic [ref=e179]:
+                  - paragraph [ref=e180]: Pir Panjal Range | Himachal Pradesh
+                  - heading "Hampta Pass Trek" [level=3] [ref=e181]
+              - generic [ref=e182]:
+                - paragraph [ref=e183]: A dramatic crossover trek from the lush green Kullu valley to the barren moonscape of Lahaul — two contrasting worlds in four days.
+                - generic [ref=e184]:
+                  - generic [ref=e185]:
+                    - img [ref=e186]
+                    - text: 14,100 ft
+                  - generic [ref=e188]:
+                    - img [ref=e189]
+                    - text: Himachal Pradesh
+                - generic [ref=e192]:
+                  - generic [ref=e193]:
+                    - text: From
+                    - paragraph [ref=e194]: ₹7,999
+                  - generic [ref=e195]:
+                    - text: View Trek
+                    - img [ref=e196]
+            - link "Roopkund Skeleton Lake Trek Difficult 6 Days Chamoli District | Uttarakhand Roopkund Skeleton Lake Trek A challenging expedition to a mysterious high-altitude glacial lake filled with ancient human skeletons, surrounded by some of India's most dramatic mountain scenery. 16,499 ft Uttarakhand From ₹13,500 View Trek" [ref=e198] [cursor=pointer]:
+              - /url: /treks/roopkund
+              - generic [ref=e199]:
+                - img "Roopkund Skeleton Lake Trek" [ref=e200]
+                - generic [ref=e202]:
+                  - generic [ref=e203]: Difficult
+                  - generic [ref=e204]:
+                    - img [ref=e205]
+                    - text: 6 Days
+                - generic [ref=e207]:
+                  - paragraph [ref=e208]: Chamoli District | Uttarakhand
+                  - heading "Roopkund Skeleton Lake Trek" [level=3] [ref=e209]
+              - generic [ref=e210]:
+                - paragraph [ref=e211]: A challenging expedition to a mysterious high-altitude glacial lake filled with ancient human skeletons, surrounded by some of India's most dramatic mountain scenery.
+                - generic [ref=e212]:
+                  - generic [ref=e213]:
+                    - img [ref=e214]
+                    - text: 16,499 ft
+                  - generic [ref=e216]:
+                    - img [ref=e217]
+                    - text: Uttarakhand
+                - generic [ref=e220]:
+                  - generic [ref=e221]:
+                    - text: From
+                    - paragraph [ref=e222]: ₹13,500
+                  - generic [ref=e223]:
+                    - text: View Trek
+                    - img [ref=e224]
+    - contentinfo [ref=e226]:
+      - generic [ref=e227]:
+        - generic [ref=e228]:
+          - generic [ref=e229]:
+            - generic [ref=e230]:
+              - img [ref=e231]
+              - generic [ref=e234]: Himalayan Treks
+            - paragraph [ref=e235]: Guided Himalayan expeditions across India. From the Valley of Flowers to Roopkund — we make the mountains accessible to every adventurer.
+          - generic [ref=e236]:
+            - heading "Treks" [level=3] [ref=e237]
+            - list [ref=e238]:
+              - listitem [ref=e239]:
+                - link "All Treks" [ref=e240] [cursor=pointer]:
+                  - /url: /treks
+              - listitem [ref=e241]:
+                - link "Day Treks" [ref=e242] [cursor=pointer]:
+                  - /url: /treks?duration=1d
+              - listitem [ref=e243]:
+                - link "Weekend Treks" [ref=e244] [cursor=pointer]:
+                  - /url: /treks?duration=2d
+              - listitem [ref=e245]:
+                - link "Expeditions" [ref=e246] [cursor=pointer]:
+                  - /url: /treks?duration=multi
+          - generic [ref=e247]:
+            - heading "Company" [level=3] [ref=e248]
+            - list [ref=e249]:
+              - listitem [ref=e250]:
+                - link "About Us" [ref=e251] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e252]:
+                - link "Contact" [ref=e253] [cursor=pointer]:
+                  - /url: /contact
+              - listitem [ref=e254]:
+                - link "Valley of Flowers" [ref=e255] [cursor=pointer]:
+                  - /url: /treks/valley-of-flowers
+              - listitem [ref=e256]:
+                - link "Roopkund Trek" [ref=e257] [cursor=pointer]:
+                  - /url: /treks/roopkund
+          - generic [ref=e258]:
+            - heading "Resources" [level=3] [ref=e259]
+            - list [ref=e260]:
+              - listitem [ref=e261]:
+                - link "Easy Treks" [ref=e262] [cursor=pointer]:
+                  - /url: /treks?difficulty=Easy
+              - listitem [ref=e263]:
+                - link "Moderate Treks" [ref=e264] [cursor=pointer]:
+                  - /url: /treks?difficulty=Moderate
+              - listitem [ref=e265]:
+                - link "Difficult Treks" [ref=e266] [cursor=pointer]:
+                  - /url: /treks?difficulty=Difficult
+              - listitem [ref=e267]:
+                - link "Trek Advice" [ref=e268] [cursor=pointer]:
+                  - /url: /contact
+        - paragraph [ref=e270]: © 2026 Himalayan Treks India. All rights reserved.
+  - button "Open Next.js Dev Tools" [ref=e276] [cursor=pointer]:
+    - img [ref=e277]
+  - alert [ref=e280]
+```

@@ -1,0 +1,196 @@
+{
+  "architectSummary": {
+    "name": "nextjs-saas",
+    "description": "Full-stack Next.js app with App Router, authentication, dashboard, and landing pages",
+    "framework": "nextjs",
+    "database": "supabase",
+    "features": [
+      "auth",
+      "database",
+      "storage",
+      "realtime",
+      "ssr",
+      "ssg",
+      "api-routes"
+    ],
+    "bestFor": [
+      "SaaS apps",
+      "dashboards",
+      "marketing sites with auth",
+      "content platforms",
+      "tools with file uploads",
+      "apps calling external APIs"
+    ],
+    "notFor": [
+      "CLI tools",
+      "backend-only services",
+      "simple static sites without backend needs"
+    ]
+  },
+  "sandbox": {
+    "templateId": "nextjs-v16",
+    "startCmd": "WATCHPACK_POLLING=true npx next dev --webpack -p 3000",
+    "port": 3000,
+    "environment": {
+      "NEXT_PUBLIC_SUPABASE_URL": "${SUPABASE_URL}",
+      "NEXT_PUBLIC_SUPABASE_ANON_KEY": "${SUPABASE_ANON_KEY}",
+      "NEXT_PUBLIC_SUPABASE_SCHEMA": "${SANDBOX_SCHEMA}",
+      "SUPABASE_SCHEMA": "${SANDBOX_SCHEMA}"
+    }
+  },
+  "name": "nextjs-fullstack",
+  "displayName": "Next.js Fullstack Template",
+  "version": "1.0.0",
+  "type": "nextjs",
+  "framework": "nextjs",
+  "language": "typescript",
+  "description": "Modern Next.js 14+ template with App Router, TypeScript, Tailwind CSS, and Supabase",
+  "structure": {
+    "pages": {
+      "pattern": "src/app/{name}/page.tsx",
+      "description": "Page components using Next.js App Router"
+    },
+    "api": {
+      "pattern": "src/app/api/{name}/route.ts",
+      "description": "API routes using Next.js Route Handlers"
+    },
+    "components": {
+      "pattern": "src/components/{name}.tsx",
+      "description": "Reusable React components"
+    },
+    "uiComponents": {
+      "pattern": "src/components/ui/{name}.tsx",
+      "description": "UI library components (shadcn/ui based)"
+    },
+    "services": {
+      "pattern": "src/services/{name}.service.ts",
+      "description": "Business logic service layers"
+    },
+    "hooks": {
+      "pattern": "src/hooks/{name}.ts",
+      "description": "Custom React hooks"
+    },
+    "types": {
+      "pattern": "src/types/{name}.ts",
+      "description": "TypeScript type definitions"
+    },
+    "lib": {
+      "pattern": "src/lib/{name}.ts",
+      "description": "Utility libraries and helpers"
+    },
+    "database": {
+      "client": "src/utils/supabase/server.ts",
+      "description": "Supabase client configuration"
+    }
+  },
+  "imports": {
+    "ui": {
+      "button": {
+        "import": "{ Button }",
+        "from": "@/components/ui/button"
+      },
+      "spinner": {
+        "import": "{ Spinner }",
+        "from": "@/components/ui/spinner"
+      },
+      "form": {
+        "import": "{ Form, Input }",
+        "from": "@/components/ui/form"
+      },
+      "card": {
+        "import": "{ Card, CardHeader, CardContent }",
+        "from": "@/components/ui/card"
+      },
+      "notifications": {
+        "import": "{ useNotifications }",
+        "from": "@/components/ui/notifications"
+      }
+    },
+    "database": {
+      "server": {
+        "import": "{ createClient }",
+        "from": "@/utils/supabase/server"
+      },
+      "client": {
+        "import": "{ createClient }",
+        "from": "@/utils/supabase/client"
+      }
+    },
+    "auth": {
+      "hooks": {
+        "import": "{ useAuth }",
+        "from": "@/lib/auth"
+      }
+    },
+    "api": {
+      "client": {
+        "import": "{ api }",
+        "from": "@/lib/api-client"
+      }
+    },
+    "navigation": {
+      "router": {
+        "import": "{ useRouter }",
+        "from": "next/navigation"
+      },
+      "link": {
+        "import": "Link",
+        "from": "next/link"
+      }
+    },
+    "utils": {
+      "cn": {
+        "import": "{ cn }",
+        "from": "@/utils/cn"
+      }
+    }
+  },
+  "patterns": {
+    "routing": "app-router",
+    "styling": "tailwind",
+    "stateManagement": "react-hooks",
+    "dataFetching": "server-components",
+    "authentication": "supabase-auth",
+    "database": "supabase",
+    "validation": "zod",
+    "apiPattern": "supabase-sdk"
+  },
+  "conventions": {
+    "fileNaming": "kebab-case",
+    "componentNaming": "PascalCase",
+    "exportStyle": "named",
+    "asyncPattern": "async-await",
+    "errorHandling": "try-catch",
+    "clientComponents": "use client directive when needed"
+  },
+  "dependencies": {
+    "required": [
+      "@supabase/supabase-js",
+      "@supabase/ssr",
+      "zod",
+      "tailwindcss"
+    ],
+    "optional": [
+      "@tanstack/react-query",
+      "date-fns",
+      "lucide-react"
+    ]
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "lint": "next lint"
+  },
+  "features": {
+    "authentication": true,
+    "database": true,
+    "api": true,
+    "ssr": true,
+    "ssg": true,
+    "typescript": true,
+    "testing": false,
+    "docker": false
+  }
+}

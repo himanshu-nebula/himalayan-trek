@@ -1,0 +1,270 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation [ref=e3]:
+      - generic [ref=e5]:
+        - link "Himalayan Treks" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img [ref=e8]
+          - generic [ref=e11]: Himalayan Treks
+        - navigation [ref=e13]:
+          - link "Home" [ref=e14] [cursor=pointer]:
+            - /url: /
+          - link "All Treks" [ref=e15] [cursor=pointer]:
+            - /url: /treks
+          - link "About" [ref=e16] [cursor=pointer]:
+            - /url: /about
+          - link "Contact" [ref=e17] [cursor=pointer]:
+            - /url: /contact
+        - generic [ref=e18]:
+          - link "Login" [ref=e19] [cursor=pointer]:
+            - /url: /auth/login
+            - button "Login" [ref=e20]:
+              - generic [ref=e21]: Login
+          - link "Sign Up" [ref=e22] [cursor=pointer]:
+            - /url: /auth/register
+            - button "Sign Up" [ref=e23]:
+              - generic [ref=e24]: Sign Up
+    - main [ref=e25]:
+      - generic [ref=e26]:
+        - img "Valley of Flowers Himalayan meadow" [ref=e28]
+        - generic [ref=e32]:
+          - generic [ref=e35]: Himalayan Treks | India
+          - heading "Walk Among Flowers & Peaks" [level=1] [ref=e36]:
+            - text: Walk Among
+            - text: Flowers & Peaks
+          - paragraph [ref=e37]: Discover India’s most breathtaking trails — from the flower-carpeted Valley of Flowers to snow-draped summits. Guided expeditions crafted for every level of adventurer.
+          - generic [ref=e38]:
+            - link "Explore Treks" [ref=e39] [cursor=pointer]:
+              - /url: /treks
+              - text: Explore Treks
+              - img [ref=e40]
+            - link "Featured Trek" [ref=e42] [cursor=pointer]:
+              - /url: /treks/valley-of-flowers
+          - generic [ref=e43]:
+            - generic [ref=e44]:
+              - paragraph [ref=e45]: 6+
+              - paragraph [ref=e46]: Iconic Trails
+            - generic [ref=e47]:
+              - paragraph [ref=e48]: 14,400ft
+              - paragraph [ref=e49]: Max Altitude
+            - generic [ref=e50]:
+              - paragraph [ref=e51]: 500+
+              - paragraph [ref=e52]: Happy Trekkers
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - generic [ref=e56]: "Find by duration:"
+          - link "1 Day Treks" [ref=e57] [cursor=pointer]:
+            - /url: /treks?duration=1d
+          - link "Weekend (2D)" [ref=e58] [cursor=pointer]:
+            - /url: /treks?duration=2d
+          - link "3-4 Days" [ref=e59] [cursor=pointer]:
+            - /url: /treks?duration=3d%2B
+          - link "Expeditions (5D+)" [ref=e60] [cursor=pointer]:
+            - /url: /treks?duration=multi
+        - generic [ref=e61]:
+          - generic [ref=e62]: "By difficulty:"
+          - link "Easy" [ref=e63] [cursor=pointer]:
+            - /url: /treks?difficulty=Easy
+          - link "Moderate" [ref=e64] [cursor=pointer]:
+            - /url: /treks?difficulty=Moderate
+          - link "Difficult" [ref=e65] [cursor=pointer]:
+            - /url: /treks?difficulty=Difficult
+      - generic [ref=e67]:
+        - generic [ref=e68]:
+          - paragraph [ref=e69]: Trek of the Season
+          - heading "Valley of Flowers Trek" [level=2] [ref=e70]
+        - generic [ref=e71]:
+          - generic [ref=e72]:
+            - img "Valley of Flowers Trek" [ref=e74]
+            - generic [ref=e75]:
+              - paragraph [ref=e76]: Starting from
+              - paragraph [ref=e77]: ₹10,500
+          - generic [ref=e78]:
+            - generic [ref=e79]:
+              - generic [ref=e80]: Moderate
+              - generic [ref=e81]:
+                - img [ref=e82]
+                - text: 6 Days
+              - generic [ref=e84]: 14,400 ft
+            - paragraph [ref=e85]: Walk through a UNESCO World Heritage meadow bursting with over 500 species of wildflowers, set against the backdrop of towering Himalayan peaks.
+            - generic [ref=e86]:
+              - generic [ref=e87]:
+                - img [ref=e88]
+                - generic [ref=e90]:
+                  - paragraph [ref=e91]: UNESCO World Heritage Meadow
+                  - paragraph [ref=e92]: Over 500 species of alpine wildflowers bloom across a 5 km wide valley
+              - generic [ref=e93]:
+                - img [ref=e94]
+                - generic [ref=e96]:
+                  - paragraph [ref=e97]: Hemkund Sahib Lake
+                  - paragraph [ref=e98]: A sacred glacial lake at 15,200 ft surrounded by seven snow-clad peaks
+              - generic [ref=e99]:
+                - img [ref=e100]
+                - generic [ref=e102]:
+                  - paragraph [ref=e103]: Pushpawati River Trail
+                  - paragraph [ref=e104]: Follow a glacial river through ancient birch and rhododendron forests
+              - generic [ref=e105]:
+                - img [ref=e106]
+                - generic [ref=e108]:
+                  - paragraph [ref=e109]: Photographer's Paradise
+                  - paragraph [ref=e110]: Blue poppy, Brahmakamal, and cobra lily among countless rare flowers
+            - link "View Full Details" [ref=e111] [cursor=pointer]:
+              - /url: /treks/valley-of-flowers
+              - text: View Full Details
+              - img [ref=e112]
+      - generic [ref=e115]:
+        - generic [ref=e116]:
+          - generic [ref=e117]:
+            - paragraph [ref=e118]: Popular Adventures
+            - heading "Choose Your Next Expedition" [level=2] [ref=e119]
+          - link "View All Treks" [ref=e120] [cursor=pointer]:
+            - /url: /treks
+            - text: View All Treks
+            - img [ref=e121]
+        - generic [ref=e123]:
+          - link "Kedarkantha Summit Trek Easy 2 Days Govind Wildlife Sanctuary | Uttarakhand Kedarkantha Summit Trek A beginner-friendly winter summit trek through snow-laden pine forests to one of the most rewarding sunrise viewpoints in the Himalayas. 12,500 ft Sankri From ₹4,999 View Trek" [ref=e125] [cursor=pointer]:
+            - /url: /treks/kedarkantha
+            - generic [ref=e126]:
+              - img "Kedarkantha Summit Trek" [ref=e127]
+              - generic [ref=e129]:
+                - generic [ref=e130]: Easy
+                - generic [ref=e131]:
+                  - img [ref=e132]
+                  - text: 2 Days
+              - generic [ref=e134]:
+                - paragraph [ref=e135]: Govind Wildlife Sanctuary | Uttarakhand
+                - heading "Kedarkantha Summit Trek" [level=3] [ref=e136]
+            - generic [ref=e137]:
+              - paragraph [ref=e138]: A beginner-friendly winter summit trek through snow-laden pine forests to one of the most rewarding sunrise viewpoints in the Himalayas.
+              - generic [ref=e139]:
+                - generic [ref=e140]:
+                  - img [ref=e141]
+                  - text: 12,500 ft
+                - generic [ref=e143]:
+                  - img [ref=e144]
+                  - text: Sankri
+              - generic [ref=e147]:
+                - generic [ref=e148]:
+                  - text: From
+                  - paragraph [ref=e149]: ₹4,999
+                - generic [ref=e150]:
+                  - text: View Trek
+                  - img [ref=e151]
+          - link "Valley of Flowers Trek Moderate 6 Days Garhwal Himalayas | Uttarakhand Valley of Flowers Trek Walk through a UNESCO World Heritage meadow bursting with over 500 species of wildflowers, set against the backdrop of towering Himalayan peaks. 14,400 ft Govindghat From ₹10,500 View Trek" [ref=e154] [cursor=pointer]:
+            - /url: /treks/valley-of-flowers
+            - generic [ref=e155]:
+              - img "Valley of Flowers Trek" [ref=e156]
+              - generic [ref=e158]:
+                - generic [ref=e159]: Moderate
+                - generic [ref=e160]:
+                  - img [ref=e161]
+                  - text: 6 Days
+              - generic [ref=e163]:
+                - paragraph [ref=e164]: Garhwal Himalayas | Uttarakhand
+                - heading "Valley of Flowers Trek" [level=3] [ref=e165]
+            - generic [ref=e166]:
+              - paragraph [ref=e167]: Walk through a UNESCO World Heritage meadow bursting with over 500 species of wildflowers, set against the backdrop of towering Himalayan peaks.
+              - generic [ref=e168]:
+                - generic [ref=e169]:
+                  - img [ref=e170]
+                  - text: 14,400 ft
+                - generic [ref=e172]:
+                  - img [ref=e173]
+                  - text: Govindghat
+              - generic [ref=e176]:
+                - generic [ref=e177]:
+                  - text: From
+                  - paragraph [ref=e178]: ₹10,500
+                - generic [ref=e179]:
+                  - text: View Trek
+                  - img [ref=e180]
+      - generic [ref=e184]:
+        - generic [ref=e185]:
+          - paragraph [ref=e186]: Why Trek With Us
+          - heading "We Make the Himalayas Accessible" [level=2] [ref=e187]
+          - paragraph [ref=e188]: Every expedition is led by certified mountain guides with safety, sustainability, and authentic experience at its core.
+        - generic [ref=e189]:
+          - generic [ref=e190]:
+            - img [ref=e192]
+            - heading "Certified Guides" [level=3] [ref=e194]
+            - paragraph [ref=e195]: Wilderness first-aid certified leaders with 100+ expeditions of experience
+          - generic [ref=e196]:
+            - img [ref=e198]
+            - heading "Safety First" [level=3] [ref=e200]
+            - paragraph [ref=e201]: Oxygen cylinders, pulse oximeters, and evacuation protocols on every trek
+          - generic [ref=e202]:
+            - img [ref=e204]
+            - heading "All Inclusive" [level=3] [ref=e206]
+            - paragraph [ref=e207]: Meals, permits, accommodation, and equipment handled — you just walk
+          - generic [ref=e208]:
+            - img [ref=e210]
+            - heading "Eco-Conscious" [level=3] [ref=e212]
+            - paragraph [ref=e213]: Leave No Trace principles, local crew employment, and minimal-impact camping
+      - generic [ref=e216]:
+        - heading "Ready for the Adventure of a Lifetime?" [level=2] [ref=e217]
+        - paragraph [ref=e218]: Browse our handpicked Himalayan treks and book your spot. Limited batches, small groups, unforgettable memories.
+        - link "Browse All Treks" [ref=e219] [cursor=pointer]:
+          - /url: /treks
+          - text: Browse All Treks
+          - img [ref=e220]
+    - contentinfo [ref=e222]:
+      - generic [ref=e223]:
+        - generic [ref=e224]:
+          - generic [ref=e225]:
+            - generic [ref=e226]:
+              - img [ref=e227]
+              - generic [ref=e230]: Himalayan Treks
+            - paragraph [ref=e231]: Guided Himalayan expeditions across India. From the Valley of Flowers to Roopkund — we make the mountains accessible to every adventurer.
+          - generic [ref=e232]:
+            - heading "Treks" [level=3] [ref=e233]
+            - list [ref=e234]:
+              - listitem [ref=e235]:
+                - link "All Treks" [ref=e236] [cursor=pointer]:
+                  - /url: /treks
+              - listitem [ref=e237]:
+                - link "Day Treks" [ref=e238] [cursor=pointer]:
+                  - /url: /treks?duration=1d
+              - listitem [ref=e239]:
+                - link "Weekend Treks" [ref=e240] [cursor=pointer]:
+                  - /url: /treks?duration=2d
+              - listitem [ref=e241]:
+                - link "Expeditions" [ref=e242] [cursor=pointer]:
+                  - /url: /treks?duration=multi
+          - generic [ref=e243]:
+            - heading "Company" [level=3] [ref=e244]
+            - list [ref=e245]:
+              - listitem [ref=e246]:
+                - link "About Us" [ref=e247] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e248]:
+                - link "Contact" [ref=e249] [cursor=pointer]:
+                  - /url: /contact
+              - listitem [ref=e250]:
+                - link "Valley of Flowers" [ref=e251] [cursor=pointer]:
+                  - /url: /treks/valley-of-flowers
+              - listitem [ref=e252]:
+                - link "Roopkund Trek" [ref=e253] [cursor=pointer]:
+                  - /url: /treks/roopkund
+          - generic [ref=e254]:
+            - heading "Resources" [level=3] [ref=e255]
+            - list [ref=e256]:
+              - listitem [ref=e257]:
+                - link "Easy Treks" [ref=e258] [cursor=pointer]:
+                  - /url: /treks?difficulty=Easy
+              - listitem [ref=e259]:
+                - link "Moderate Treks" [ref=e260] [cursor=pointer]:
+                  - /url: /treks?difficulty=Moderate
+              - listitem [ref=e261]:
+                - link "Difficult Treks" [ref=e262] [cursor=pointer]:
+                  - /url: /treks?difficulty=Difficult
+              - listitem [ref=e263]:
+                - link "Trek Advice" [ref=e264] [cursor=pointer]:
+                  - /url: /contact
+        - paragraph [ref=e266]: © 2026 Himalayan Treks India. All rights reserved.
+  - button "Open Next.js Dev Tools" [ref=e272] [cursor=pointer]:
+    - img [ref=e273]
+  - alert [ref=e276]
+```
